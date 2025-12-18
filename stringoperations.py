@@ -1,0 +1,6 @@
+name=input("enter your name: ")
+print(name)
+print(name.upper())
+print(name.lower())
+print(name[0:3])
+print(len(name))

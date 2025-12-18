@@ -1,0 +1,11 @@
+name=input("Enter your name: ")
+print("Hello,",name,"!")
+age=int(input("enter your age: "))
+print("your age after 10 years will be:",age+10)
+a=int(input("enter the integer: "))
+b=float(input('enter the decimal: '))
+c=input('enter the string: ')
+print(type(a))
+print(type(b))
+print(type(c))
+
